@@ -1,0 +1,3 @@
+model: nnunet-plain
+fold: 0
+seed: 1

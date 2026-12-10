@@ -1,0 +1,7 @@
+description: nnU-Net default network trained with progressive growing of patch size (Fischer et al. 2024)
+adapter: nnunet
+inputs: [pre, post1, post2]
+params:
+  trainer: nnUNetTrainer_PGPS
+  plans: nnUNetPlans
+  configuration: 3d_fullres

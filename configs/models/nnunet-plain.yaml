@@ -1,0 +1,7 @@
+description: nnU-Net default, PlainConvUNet (Isensee et al. 2021)
+adapter: nnunet
+inputs: [pre, post1, post2]
+params:
+  trainer: nnUNetTrainer
+  plans: nnUNetPlans
+  configuration: 3d_fullres

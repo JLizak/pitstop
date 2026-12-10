@@ -1,0 +1,4 @@
+model: nnunet-plain
+dataset: "502"
+fold: 0
+epochs: 5

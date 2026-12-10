@@ -1,0 +1,4 @@
+# Values every experiment gets unless its own file sets them.
+dataset: "503"   # Dataset503_DCE3: MAMA-MIA, 3 phases, clean train/test split
+epochs: 1000     # nnU-Net's default
+seed: 0          # nnU-Net has no seed option: this only tells repeated runs apart

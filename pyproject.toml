@@ -29,9 +29,8 @@ dev = ["pytest>=8", "ruff>=0.6"]
 [project.urls]
 Repository = "https://github.com/JLizak/pitstop"
 
-# Uncomment once src/pitstop/cli.py has a main() function:
-# [project.scripts]
-# pitstop = "pitstop.cli:main"
+[project.scripts]
+pitstop = "pitstop.cli:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/pitstop"]

@@ -1,0 +1,7 @@
+description: nnU-Net residual encoder U-Net, L preset (Isensee et al. 2024); needs nnUNetPlannerResEncL plans
+adapter: nnunet
+inputs: [pre, post1, post2]
+params:
+  trainer: nnUNetTrainer
+  plans: nnUNetResEncUNetLPlans
+  configuration: 3d_fullres
